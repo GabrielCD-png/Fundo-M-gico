@@ -1,0 +1,51 @@
+<!DOCTYPE html><!--versão html5-->
+<html lang="PT-BR"><!--idioma português brasileiro-->
+<head><!--Topo da pagina (acima da barra de pesquisa)-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><!--Pré-conexão para otimizar carregamento de fontes-->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!--Pré-conexão para otimizar carregamento de fontes-->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet"> <!--Fonte Roboto Mono-->
+    <title>Fundo Mágico</title><!--Título da pagina-->
+    <link rel="stylesheet" href="./src/css/reset.css"><!--Reset de estilos para padronizar aparência-->
+    <link rel="stylesheet" href="./src/css/estilos.css"><!--Estilos personalizados para a pagina-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"><!--Ícones do Font Awesome para redes sociais-->
+</head>
+<body><!--Corpo da pagina (tudo que aparece na tela)-->
+    <header class="header"><!--Cabeçalho da pagina-->
+        <h1>Fundo Mágico</h1><!--Título da pagina-->
+        <p class="subtitle">Bem-vindo ao Fundo Mágico!Transforme suas ideias em backgrounds incríveis com o poder da IA.
+            Descreva o que você imagina e veja a magia acontecer.</p><!--Subtítulo da pagina-->
+    </header><!--Fim do cabeçalho-->
+    <main class="container"> <!--Conteúdo principal da pagina-->
+        <section class="card main-card"><!--Seção principal da pagina-->
+            <h2 class="card-header">Descreva o background que deseja criar</h2><!--Título da seção principal-->
+            <form class="form-group"><!--Formulário para descrição do background-->
+                <textarea name="description"
+                    placeholder="Ex:Um gradiente azul suave que vai do azul claro até o azul escuro"></textarea><!--Campo de texto para descrição do background-->
+                <button id="generate-btn" class="btn-magic"><!--Botão para gerar o background-->
+                    <span>Gerar Background Mágico</span><!--Texto do botão-->
+                </button>
+            </form>
+        </section><!--Fim da seção principal-->
+        <section id="preview-section" class="preview-card"></section>
+        <section id="code-output" class="code-grid"><!--Seção para exibir o código gerado-->
+            <div class="card code-card"><!--Card para código HTML-->
+                <h3 class="code-title">Codigo HTML</h3>
+                <pre id="html-code" class="code-block"></pre>
+            </div>
+            <div class="card code-card"><!--Card para código CSS-->
+                <h3 class="code-title">Codigo CSS</h3>
+                <pre id="css-code" class="code-block"></pre>
+            </div>
+        </section>
+    </main><!--Fim do conteúdo principal-->
+    <footer>
+        <p>Conecte-se comigo:</p>
+        <div class="dock"> 
+            <div class="icons"><a href="https://www.linkedin.com/in/gabriel-cardoso-6b58982a5" target="_blank"><i class="fa fa-linkedin-square"></i></a></div>
+            <div class="icons"><a href="https://github.com/GabrielCD-png" target="_blank"><i class="fa fa-github-square"></i></a></div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+body{
+    color: white;
+    background: url(../Imagens/bg.JPG);
+    font-family: 'Roboto Mono',monospace;
+    line-height: 1.4;/*Espaçamento entre linhas para melhorar a legibilidade*/
+    padding: 32px 24px;/*Espaçamento interno para evitar que o conteúdo fique colado nas bordas*/
+}
+.header{
+    text-align: center;
+    margin-bottom: 48px;/*Espaçamento abaixo do cabeçalho para separar do conteúdo*/
+    position: relative;/*Permite posicionar elementos filhos de forma absoluta dentro do container*/
+    z-index: 99;/*Garante que o cabeçalho fique acima de outros elementos*/
+}
+.header h1{
+    font-size: 48px;/*Tamanho da fonte do título principal*/
+    margin-bottom: 16px;/*Espaçamento abaixo do título para separar do subtítulo*/
+}
+.subtitle{
+    font-size: 19.2px;/*Tamanho da fonte do subtítulo*/
+    color: rgba(255, 255, 255, 0.8);/*Cor mais clara para o subtítulo*/
+    max-width: 700px;/*Largura máxima para evitar que o texto fique muito largo em telas grandes*/ 
+    margin: 0 auto;/*Centraliza o subtítulo horizontalmente*/
+}
+.container{ 
+    max-width: 1024px;/*Largura máxima do container para evitar que o conteúdo fique muito largo em telas grandes*/
+    margin: 0 auto;/*Centraliza o container horizontalmente*/
+    position: relative;/*Permite posicionar elementos filhos de forma absoluta dentro do container*/
+    z-index: 0;/*Garante que o container fique abaixo do cabeçalho*/
+}
+.card{ 
+    border: 1px solid rgba(255, 255, 255, 0.1);/*Borda mais clara para o card*/
+    border-radius: 16px;/*Bordas arredondadas para um visual mais suave*/
+    padding: 32px;/*Espaçamento interno para evitar que o conteúdo fique colado nas bordas do card*/
+    margin-bottom: 32px;/*Espaçamento abaixo do card para separar dos próximos cards*/
+}
+.card-header{
+    text-align: center;
+    margin-bottom: 32px;/*Espaçamento abaixo do título do card para separar do conteúdo*/
+    font-size: 20.8px;/*Tamanho da fonte do título do card*/   
+}
+.form-group textarea{
+    background-color: rgba(255, 255, 255, 0.05);/*Fundo semi-transparente para o campo de texto*/
+    color: white;
+    width: 100%;/*Largura total do campo de texto para preencher o card*/
+    min-width: 120px;/*Largura mínima para evitar que o campo fique muito estreito em telas pequenas*/
+    padding:  16px;/*Espaçamento interno para melhorar a usabilidade do campo de texto*/
+    border: 1px solid #474646;/*Borda mais clara para o campo de texto*/
+    border-radius: 8px;/*Bordas arredondadas para um visual mais suave*/
+    font-size: 16px;/*Tamanho da fonte do campo de texto*/
+    margin-bottom: 20px;/*Espaçamento abaixo do campo de texto para separar do próximo elemento*/
+}
+.form-group textarea:focus{
+    outline: none;/*Remove a borda de foco padrão do navegador*/
+    border-color: #a655f7;/*Borda roxa para indicar que o campo está em foco*/
+}
+.form-group textarea::placeholder{
+    color: #a19e9e;
+}
+.form-group button{
+    width: 100%;/*Largura total do botão para preencher o card*/
+    padding: 16px 32px;/*Espaçamento interno para melhorar a usabilidade do botão*/
+    background: linear-gradient(90deg,#a655f7 0%,#ff80aa 100%);/*Gradiente de fundo para o botão*/ 
+    color: white;
+    border: none;/*Remove a borda padrão do botão*/
+    border-radius: 8px;/*Bordas arredondadas para um visual mais suave*/
+    font-size: 16px;/*Tamanho da fonte do botão*/
+    font-weight: 600;/*Peso da fonte para deixar o texto do botão mais destacado*/
+    cursor: pointer;/*Cursor de ponteiro para indicar que o botão é clicável*/
+    transition: all 0.3s ease;/*Transição suave para a mudança de estilo ao passar o mouse*/
+}
+.form-group .btn-magic:hover{
+    transform: translateY(-2px);/*Leve elevação do botão ao passar o mouse*/
+}
+.preview-card{
+    display: none;/*Esconde o card de pré-visualização inicialmente*/
+}
+.code-grid{
+    display: flex;/*Usa flexbox para organizar os códigos em uma grade*/
+    gap: 24px;/*Espaçamento entre os códigos*/
+}
+.code-card{
+    background-color: #21242a;/*Fundo escuro para os cards de código*/
+    border: 1px solid #ffffff33;/*Borda semi-transparente para os cards de código*/
+    border-radius: 8px;/*Bordas arredondadas para um visual mais suave*/
+    padding: 24px;/*Espaçamento interno para evitar que o conteúdo fique colado nas bordas do card*/
+    width: 50%;/*Largura de cada card de código para criar uma grade de 2 colunas*/
+}
+.code-title{
+    font-size: 20px;/*Tamanho da fonte do título do código*/
+    margin-bottom: 16px;/*Espaçamento abaixo do título para separar do código*/
+}
+.code-block{
+    background-color: #0a0c11;/*Fundo ainda mais escuro para o bloco de código*/
+    color: #5eead4;/*Cor ciano para o texto do código*/
+    border-radius: 8px ;/*Bordas arredondadas para o bloco de código*/
+    padding: 16px;/*Espaçamento interno para melhorar a legibilidade do código*/
+    font-size: 14px;/*Tamanho da fonte do código*/
+
+    white-space: pre-wrap;/*Preserva quebras de linha e espaços em branco no código*/
+    word-wrap: break-word;/*Permite que palavras longas sejam quebradas para evitar overflow*/
+}
+.dock {
+    display: flex; /* Usa flexbox para alinhar os ícones horizontalmente */
+    gap: 20px; /* Cria espaço de 20px entre cada ícone */
+    justify-content: center; /* Centraliza os ícones horizontalmente */
+}
+
+/* Classe .icons: Estiliza cada ícone individualmente */
+.icons{
+    font-size: 38px; /* Define o tamanho do ícone em 38 pixels */
+    color: white; /* Define a cor do ícone em branco */
+    cursor: pointer; /* Muda o cursor para "mão" quando passa sobre o ícone, indicando que é clicável */
+    transition: 0.25s; /* Cria uma transição suave de 0.25 segundos para qualquer mudança */
+    display: flex; /* Usa flexbox para centralizar o conteúdo do ícone */
+    justify-content: center; /* Centraliza horizontalmente o conteúdo */
+    align-items: center; /* Centraliza verticalmente o conteúdo */
+}
+
+/* Pseudo-classe :hover: Define o comportamento quando o mouse passa sobre o ícone */
+.icons:hover{
+    transform: translateY(-15px) scale(1.7); 
+    /* translateY(-15px): Move o ícone 15px para cima
+       scale(1.7): Aumenta o tamanho do ícone em 70% (fica 1.7x maior)
+       Resultado: Efeito de "pulo" com aumento de tamanho ao passar o mouse */
+}
+footer p{
+    text-align: center;/*Centraliza o texto do rodapé*/
+    margin: 8px 0;/*Espaçamento vertical entre os parágrafos do rodapé*/
+}
